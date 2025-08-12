@@ -1,0 +1,61 @@
+{
+	"textures": [
+		{
+			"image": "Goal Bar",
+			"format": "RGBA8888",
+			"size": {
+				"w": 1461,
+				"h": 112
+			},
+			"scale": 1,
+			"frames": [
+				{
+					"filename": "Goal Back.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 800,
+						"h": 200
+					},
+					"spriteSourceSize": {
+						"x": 19,
+						"y": 42,
+						"w": 763,
+						"h": 112
+					},
+					"frame": {
+						"x": 0,
+						"y": 0,
+						"w": 763,
+						"h": 112
+					}
+				},
+				{
+					"filename": "Goal Bar.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 800,
+						"h": 200
+					},
+					"spriteSourceSize": {
+						"x": 52,
+						"y": 56,
+						"w": 698,
+						"h": 88
+					},
+					"frame": {
+						"x": 763,
+						"y": 0,
+						"w": 698,
+						"h": 88
+					}
+				}
+			]
+		}
+	],
+	"meta": {
+		"app": "http://free-tex-packer.com",
+		"version": "0.6.7"
+	}
+}
